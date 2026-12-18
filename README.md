@@ -25,15 +25,6 @@ It is designed as a recruiter-friendly full-stack project with a clean UI, Supab
 - Radix UI
 - QR code generation and scanning utilities
 
-## Screenshots
-
-Add production screenshots in the `screenshots/` folder with clear filenames such as:
-
-- `screenshots/login-page.png`
-- `screenshots/student-dashboard.png`
-- `screenshots/qr-token.png`
-- `screenshots/admin-dashboard.png`
-- `screenshots/scanner-interface.png`
 
 If you are preparing this for a portfolio or resume, include the most visually useful screens near the top of the repository and in the README.
 
@@ -93,7 +84,7 @@ Deploy the app to Vercel or Netlify and replace the placeholder below with your 
 
 ## Live Demo
 
-https://your-project.vercel.app
+[https://your-project.vercel.app](https://qr-based-token-booking.vercel.app/)
 
 ## Future Enhancements
 
